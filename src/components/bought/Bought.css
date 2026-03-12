@@ -1,0 +1,195 @@
+.bought {
+  padding: 50px 0;
+}
+
+.bought__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.bought__title {
+  font-size: 31px;
+  font-weight: 800;
+  font-family: "Lato", sans-serif;
+  line-height: 95%;
+  color: #232321;
+}
+
+.bought__view {
+  background: #fcbd01;
+  width: 117px;
+  height: 43px;
+  border: none;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #0a0a0a;
+  font-family: "Rubik", sans-serif;
+  cursor: pointer;
+}
+
+.bought__grid {
+  display: grid;
+  grid-template-columns: 1fr 3fr;
+}
+
+.bought__big {
+  border: 1px solid #e4e7e9;
+  padding: 22px;
+  position: relative;
+}
+
+.bought__badge {
+  font-size: 12px;
+  font-weight: 600;
+  font-family: "Public Sans", sans-serif;
+  padding: 6px 10px;
+  border-radius: 2px;
+  position: absolute;
+  left: 15px;
+}
+
+.bought__badge--yellow {
+  background: #efd33d;
+  top: 15px;
+}
+
+.bought__badge--red {
+  background: #ee5858;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 12px;
+  line-height: 16px;
+  font-family: "Public Sans", sans-serif;
+  top: 50px;
+}
+
+.bought__big-img {
+  width: 100%;
+  height: 250px;
+  object-fit: contain;
+}
+
+.bought__rating {
+  margin-top: 15px;
+  font-weight: 400;
+  color: #77878f;
+  font-size: 14px;
+  font-weight: 20px;
+  font-family: "Public Sans", sans-serif;
+}
+
+.bought__name {
+  color: #191c1f;
+  font-weight: 600;
+  font-family: "Lato", sans-serif;
+  font-size: 16px;
+  line-height: 24px;
+  margin: 12px 0;
+}
+
+.bought__prices {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.bought__old {
+  text-decoration: line-through;
+  color: #adb7bc;
+  font-weight: 400;
+  font-family: "Public Sans", sans-serif;
+  font-size: 16px;
+  line-break: 24px;
+}
+
+.bought__price {
+  color: #2da5f3;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 24px;
+  font-family: "Public Sans", sans-serif;
+}
+
+.bought__desc {
+  font-size: 14px;
+  font-family: "Public Sans", sans-serif;
+  line-height: 20px;
+  color: #5f6c72;
+  margin: 10px 0;
+}
+
+.bought__buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.bought__icon {
+  border: none;
+  background: white;
+  padding: 8px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.bought__cart {
+  background: #1877f2;
+  color: #ffffff;
+  width: 174px;
+  height: 49px;
+  border-radius: 4px;
+  cursor: pointer;
+  border: none;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: "Public Sans", sans-serif;
+  line-height: 48px;
+  letter-spacing: 1.2%;
+  align-items: center;
+}
+
+.bought__cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.bought__card {
+  border: 1px solid #E4E7E9;
+  padding: 12px 15px; 
+  position: relative;
+}
+
+.bought__card--p {
+    font-family: "Lato", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    color: #191C1F;
+    margin-bottom: -10px;
+}
+
+.bought__price2 {
+    color: #2DA5F3;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 20px;
+    font-family: "Public Sans", sans-serif;
+}
+
+.bought__badge--gray {
+    background-color: #929FA5;
+    color: #ffffff;
+}
+
+.bought__img {
+  width: 100%;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 10px;
+}

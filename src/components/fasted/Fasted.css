@@ -1,0 +1,42 @@
+.fasted {
+  margin-top: 25px;
+}
+
+.fasted__wrapper {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border: 1px solid #E4E7E9;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.fasted__item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 25px;
+  border-right: 1px solid #E4E7E9;
+}
+
+.fasted__item:last-child {
+  border-right: none;
+}
+
+.fasted__icon img {
+  width: 40px;
+}
+
+.fasted__title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #191C1F;
+  font-family: "Public Sans", sans-serif;
+  margin-bottom: 3px;
+}
+
+.fasted__text {
+  font-size: 14px;
+  color: #5F6C72;
+  font-family: "Public Sans", sans-serif;
+  font-weight: 400;
+}

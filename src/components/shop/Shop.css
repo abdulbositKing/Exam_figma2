@@ -1,0 +1,33 @@
+.shop {
+  margin-top: 40px;
+}
+
+.shop__title {
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 95%;
+  font-family: "Lato", sans-serif;
+  margin-bottom: 30px;
+  color: #232321;
+}
+
+.shop__grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 60px;
+}
+
+.shop__card {
+  background: #F4F4F4;
+  border-radius: 16px;
+  width: 168px;
+  height: 168px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.shop__img {
+    max-width: 109px;
+    max-height: 100px;
+}

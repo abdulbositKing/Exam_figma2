@@ -1,0 +1,157 @@
+.footer {
+  background: #191c1f;
+  padding: 80px 100px;
+}
+
+.footer__grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr 1.6fr;
+  gap: 40px;
+}
+
+.footer__logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.footer__circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #ff8a00;
+}
+
+.footer__logo h2 {
+  color: #ffffff;
+  font-size: 24px;
+  line-height: 30px;
+  font-family: "Public Sans", sans-serif;
+  font-weight: 700;
+}
+
+.footer__support {
+  font-size: 12px;
+  line-height: 15px;
+  font-weight: 400;
+  font-family: "Public Sans", sans-serif;
+  color: #77878f;
+  margin-bottom: 10px;
+}
+
+.footer__phone {
+  color: #ffffff;
+  font-weight: 500;
+  font-family: "Public Sans", sans-serif;
+  margin-bottom: 13.5px;
+  line-height: 18px;
+}
+
+.footer__address {
+  font-size: 14px;
+  line-height: 18px;
+  color: #adb7bc;
+  font-family: "Public Sans", sans-serif;
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+
+.footer__email {
+  font-size: 13px;
+  font-weight: 500;
+  font-family: "Public Sans", sans-serif;
+  line-height: 18px;
+  color: #ffffff;
+  margin-top: 10px;
+}
+
+.footer__title {
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 18px;
+  font-weight: 500;
+  font-family: "Public Sans", sans-serif;
+  margin-bottom: 15px;
+}
+
+.footer__item {
+  font-size: 13px;
+  color: #929fa5;
+  font-weight: 500;
+  font-family: "Public Sans", sans-serif;
+  line-height: 15px;
+  margin-top: 20px;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+.footer__browse {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: 500;
+  font-family: "Public Sans", sans-serif;
+  line-height: 15px;
+  cursor: pointer;
+  color: #ebc80c;
+  font-size: 13px;
+}
+
+.footer__apps {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.footer__apps--app {
+  width: 170px;
+  height: 70px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  gap: 16px;
+  cursor: pointer;
+  background-color: #303639;
+  cursor: pointer;
+}
+
+.footer__apps--app img {
+  width: 26px;
+  height: 26px;
+}
+
+.footer__apps--app p {
+  color: #ffffff;
+  font-size: 12px;
+  line-height: 18px;
+  font-weight: 500;
+  font-family: "Lato", sans-serif;
+  margin-bottom: 3px;
+}
+
+.footer__apps--app h3 {
+    color: #ffffff;
+    font-size: 15px;
+    line-height: 18px;
+    font-weight: 700;
+    font-family: "Lato", sans-serif;
+}
+
+.footer__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.footer__tag {
+  border: 1px solid #303639;
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 2px;
+  font-weight: 500;
+  font-family: "Public Sans", sans-serif;
+  color: #FFFFFF;
+  line-height: 15px;
+  cursor: pointer;
+}
