@@ -1,5 +1,5 @@
 import Banner from "../components/banner/Banner";
-import BannerBgImg from "../assets/banner-bg-img.png";
+import BannerBgImg from "../assets/Banner-bg-img.png";
 import BannerImg from "../assets/Banner-img.png";
 
 import Fasted from "../components/fasted/Fasted";
